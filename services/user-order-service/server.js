@@ -29,7 +29,6 @@ app.use(
   express.json()
 );
 
-
 app.get(
   "/health",
   (req, res) => {
@@ -41,7 +40,6 @@ app.get(
     });
   }
 );
-
 
 app.use(
   "/api/auth",
@@ -57,7 +55,6 @@ app.use(
 const PORT =
   process.env.PORT ||
   5001;
-
 
 const startServer =
   async () => {
